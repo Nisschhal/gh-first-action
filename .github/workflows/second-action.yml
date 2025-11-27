@@ -1,0 +1,12 @@
+name: Second Action
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello
+        run: echo "hello world!"
+      - name: Print Feelings
+        run: echo "I am getting the hang of actions"
+        
+  
